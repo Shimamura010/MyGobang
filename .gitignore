@@ -1,0 +1,39 @@
+# 编译生成的文件
+Debug/
+Release/
+x64/
+x86/
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.obj
+*.log
+*.tlog
+*.lastbuildstate
+
+# VS 用户特定文件
+*.suo
+*.user
+*.sln.docstates
+
+# 项目中间文件
+*.ipch
+*.aps
+*.ncb
+*.opendb
+*.opensdf
+*.sdf
+*.cachefile
+
+# 本地配置文件
+*.psess
+*.vsp
+*.vspx
+
+# 其他
+*.bak
+*.tmp
+Thumbs.db
